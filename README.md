@@ -15,20 +15,20 @@ I test software for a living, and now I test AI too. 15+ years helping teams shi
 
 ## 🚀 Featured Projects
 
-### 🎫 [demo-qa-ai](https://github.com/zeketests/demo-qa-ai): From Jira ticket to Playwright test, with Claude Code
+### 🎫 [Agentic QA Playwright](https://github.com/zeketests/agentic-qa-playwright): From Jira ticket to Playwright test, with Claude Code
 Jira work items with acceptance criteria go in, Playwright tests come out, and results are written back to Jira. Custom **Claude Code Skills** automate each item: every acceptance criterion maps to an `expect()`, tests are tagged by Jira key, and API tests validate response contracts with **Zod**.
 `Playwright` `TypeScript` `Jira API` `Zod` `Claude Code` `Allure` `GitHub Actions`
 
-### 🔍 [rag-eval-project](https://github.com/zeketests/rag-eval-project): Testing a RAG system like a QA engineer
+### 🔍 [RAG eval](https://github.com/zeketests/rag-eval-project): Testing a RAG system like a QA engineer
 A local Retrieval-Augmented Generation app over 151 Pokémon, plus an **evaluation framework** to test it. It uses a golden dataset of 50 cases, retrieval hit-rate metrics, an **LLM-as-judge** grader, rule-based checks for refusals, and error analysis.
 **Result:** 98% answer correctness. It refused all "memory trap" questions instead of hallucinating, and the one failure was traced to reasoning, not retrieval.
 `Python` `Ollama` `sentence-transformers` `pytest`
 
-### 🤖 [ai-gen-framework](https://github.com/zeketests/ai-gen-framework): A test framework designed for AI agents to maintain
+### 🤖 [AI Generated Framework](https://github.com/zeketests/ai-gen-framework): A test framework designed for AI agents to maintain
 A Playwright framework built so that **AI coding agents write, extend and maintain the tests**, with a custom `/pr` skill for agent-driven test generation and pull requests. It includes **axe-core accessibility scans** (WCAG 2 A/AA) and a lint-gated CI pipeline.
 `Playwright` `TypeScript` `Claude Code` `axe-core` `GitHub Actions`
 
-### 🧠 [playwright-engineer](https://github.com/zeketests/playwright-engineer): A Claude Code Skill
+### 🧠 [playwright Engineer](https://github.com/zeketests/playwright-engineer): A Claude Code Skill
 A **Claude Skill** that turns Claude into a Senior QA Automation Engineer. It enforces POM, typed fixtures, semantic locators, auth patterns, API mocking and CI best practices, and loads its reference guides on demand to save tokens.
 `Claude Code` `Agent Skills` `Playwright`
 
