@@ -15,14 +15,14 @@ I test software for a living, and now I test AI too. 15+ years helping teams shi
 
 ## 🚀 Featured Projects
 
+### 🎫 [demo-qa-ai](https://github.com/zeketests/demo-qa-ai): From Jira ticket to Playwright test, with Claude Code
+Jira work items with acceptance criteria go in, Playwright tests come out, and results are written back to Jira. Custom **Claude Code Skills** automate each item: every acceptance criterion maps to an `expect()`, tests are tagged by Jira key, and API tests validate response contracts with **Zod**.
+`Playwright` `TypeScript` `Jira API` `Zod` `Claude Code` `Allure` `GitHub Actions`
+
 ### 🔍 [rag-eval-project](https://github.com/zeketests/rag-eval-project): Testing a RAG system like a QA engineer
 A local Retrieval-Augmented Generation app over 151 Pokémon, plus an **evaluation framework** to test it. It uses a golden dataset of 50 cases, retrieval hit-rate metrics, an **LLM-as-judge** grader, rule-based checks for refusals, and error analysis.
 **Result:** 98% answer correctness. It refused all "memory trap" questions instead of hallucinating, and the one failure was traced to reasoning, not retrieval.
 `Python` `Ollama` `sentence-transformers` `pytest`
-
-### 🎭 [saucedemo-playwright-claude](https://github.com/zeketests/saucedemo-playwright-claude): AI-assisted E2E framework
-A full test automation framework built with **Claude Code**: **91 tests** (74 browser + 17 API), Page Object Model, `@smoke`/`@regression` tags, known defects tracked with `test.fail()`, Docker runs, and Allure reports published to GitHub Pages from CI.
-`Playwright` `TypeScript` `Docker` `GitHub Actions` `Allure`
 
 ### 🤖 [ai-gen-framework](https://github.com/zeketests/ai-gen-framework): A test framework designed for AI agents to maintain
 A Playwright framework built so that **AI coding agents write, extend and maintain the tests**, with a custom `/pr` skill for agent-driven test generation and pull requests. It includes **axe-core accessibility scans** (WCAG 2 A/AA) and a lint-gated CI pipeline.
